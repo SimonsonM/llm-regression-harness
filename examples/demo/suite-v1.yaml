@@ -1,0 +1,12 @@
+# Offline demo: same cases as ../ticket-triage.yaml, mock models with canned replies.
+# v1 = baseline
+name: ticket-triage (demo v1)
+cases_from: ../ticket-triage.yaml
+models:
+  - id: frontier-model
+    provider: mock
+    answers_file: frontier.yaml
+    price: {input: 3.0, output: 15.0}
+  - id: small-local-model
+    provider: mock
+    answers_file: small-v1.yaml

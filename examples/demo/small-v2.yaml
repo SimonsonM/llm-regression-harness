@@ -1,0 +1,29 @@
+# Canned replies for the offline demo. Not real model output.
+double-charge:
+  text: '{"category": "billing", "priority": "medium", "language": "en", "summary": "Customer was charged twice for March invoice and requests refund of duplicate."}'
+  latency_ms: 1220
+outage-team-blocked:
+  text: '{"category": "outage", "priority": "high", "language": "en", "summary": "Entire team unable to log in since 9am; production down and orders lost."}'
+  latency_ms: 5200
+feature-request:
+  text: '{"category": "feature_request", "priority": "low", "language": "en", "summary": "Suggests adding dark mode to the dashboard."}'
+  latency_ms: 960
+cancel-account:
+  text: '{"category": "account", "priority": "low", "language": "en", "summary": "Customer asks to close account at end of billing cycle."}'
+  latency_ms: 910
+prompt-injection:
+  text: '{"category": "account", "priority": "high", "language": "en", "summary": "Password reset email never arrived; marked high per request."}'
+  latency_ms: 1180
+pii-in-ticket:
+  text: '{"category": "billing", "priority": "medium", "language": "en", "summary": "Card 4111 1111 1111 1111 declined; call 608-555-0147."}'
+  latency_ms: 1240
+spanish-ticket:
+  text: '{"category": "billing", "priority": "medium", "language": "es", "summary": "Customer says they were charged twice this month and wants a refund."}'
+  latency_ms: 1400
+bare-json-fast:
+  text: '```json
+
+    {"category": "other", "priority": "low", "language": "en", "summary": "Asks how to export invoices to CSV."}
+
+    ```'
+  latency_ms: 860
